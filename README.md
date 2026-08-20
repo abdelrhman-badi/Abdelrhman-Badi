@@ -1,9 +1,12 @@
-- 👋Hi i,m Darkside 
-- 👀 I’m interested in python,javascript and nodjs
-- 🌱 I’m currently learning python and php
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me  abdlformal@gmail.com 
-  
+**👨‍🎓 Abdelrhman Badi**
 
+🎓 **BCA Student**
+🐍 **Learning Python**
+📊 **Exploring Data Science**
+🤖 **Studying Artificial Intelligence & Machine Learning**
+💻 **Passionate About Technology & Software Development**
+🚀 **Building Skills Through Projects & Continuous Learning**
+
+Driven by curiosity and a passion for solving real-world problems with data and AI while continuously growing as a future tech professional.
 
 
